@@ -1,1 +1,1 @@
-# 30-day-frontend-challenge
+challenge
